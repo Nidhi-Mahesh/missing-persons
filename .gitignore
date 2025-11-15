@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+ENV/
+.env/
+
+# Django
+*.sqlite3
+/media/
+/staticfiles/
+
+# IDEs
+.vscode/
+*.swp
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# Node
+node_modules/
+
+# Ignore uploaded images
+core/public/static/missing_persons/
+
+# Secrets
+.env
+
+# Byte-compiled
+*.pyc

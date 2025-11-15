@@ -5,16 +5,16 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>Bharatiya Rescue</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
+  <title>Lost&Found - Reunite & Restore</title>
+  <meta content="AI-powered missing person detection and reunification" name="description">
+  <meta content="missing persons, AI detection, face recognition" name="keywords">
 
   <!-- Favicons -->
   <link href="/media/img/favicon.png" rel="icon">
   <link href="/media/img/apple-touch-icon.png" rel="apple-touch-icon">
 
   <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Jost:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700|Inter:300,400,500,600,700" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="/static/assets/vendor/aos/aos.css" rel="stylesheet">
@@ -28,22 +28,259 @@
   <!-- Template Main CSS File -->
   <link href="/static/assets/css/style.css" rel="stylesheet">
 
-  <!-- =======================================================
-  * Template Name: Arsha
-  * Updated: Jul 27 2023 with Bootstrap v5.3.1
-  * Template URL: https://bootstrapmade.com/arsha-free-bootstrap-html-template-corporate/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
-</head>
+  <style>
+    :root {
+      --primary: #8b7ec9;
+      --primary-light: #c5b5e0;
+      --secondary: #f5f3ff;
+      --white: #ffffff;
+      --dark: #2d2540;
+      --text: #444;
+    }
 
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      background-color: var(--white);
+    }
+
+    /* Header Styling */
+    #header {
+      background: linear-gradient(135deg, var(--primary) 0%, #9b8fd9 100%);
+      box-shadow: 0 2px 20px rgba(139, 126, 201, 0.15);
+      padding: 20px 0;
+    }
+
+    #header .logo a {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--white) !important;
+      letter-spacing: -0.5px;
+    }
+
+    #header .navbar ul li a {
+      color: rgba(255, 255, 255, 0.85) !important;
+      font-weight: 500;
+      font-size: 15px;
+      transition: all 0.3s ease;
+    }
+
+    #header .navbar ul li a:hover,
+    #header .navbar ul li a.active {
+      color: var(--white) !important;
+    }
+
+    .getstarted {
+      background: var(--white) !important;
+      color: var(--primary) !important;
+      padding: 8px 24px !important;
+      border-radius: 25px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .getstarted:hover {
+      background: var(--secondary) !important;
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(139, 126, 201, 0.2);
+    }
+
+    /* Hero Section */
+    #hero {
+      background: linear-gradient(135deg, var(--secondary) 0%, var(--white) 100%);
+      padding: 80px 0 40px;
+      min-height: 600px;
+    }
+
+    #hero h1 {
+      font-size: 48px;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 20px;
+      letter-spacing: -1px;
+    }
+
+    #hero h2 {
+      font-size: 18px;
+      color: var(--text);
+      margin-bottom: 30px;
+      line-height: 1.6;
+      font-weight: 400;
+    }
+
+    .btn-get-started {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--primary) 0%, #9b8fd9 100%);
+      color: white !important;
+      padding: 12px 32px;
+      border-radius: 25px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      margin-right: 15px;
+    }
+
+    .btn-get-started:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(139, 126, 201, 0.3);
+    }
+
+    /* Sections */
+    .section-title h2 {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 15px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    /* About Section */
+    #about {
+      padding: 60px 0;
+      background: var(--white);
+    }
+
+    #about .content ul li {
+      color: var(--text);
+      padding: 8px 0;
+    }
+
+    /* Services/Technologies Section */
+    .services {
+      background: var(--secondary);
+      padding: 60px 0;
+    }
+
+    .icon-box {
+      background: var(--white);
+      border-radius: 10px;
+      padding: 40px 20px;
+      text-align: center;
+      border-left: 4px solid var(--primary);
+      transition: all 0.3s ease;
+      box-shadow: 0 2px 10px rgba(139, 126, 201, 0.1);
+    }
+
+    .icon-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(139, 126, 201, 0.15);
+    }
+
+    .icon-box .icon {
+      color: var(--primary);
+      font-size: 36px;
+      margin-bottom: 15px;
+    }
+
+    /* Team Section */
+    #team {
+      background: var(--white);
+      padding: 60px 0;
+    }
+
+    .member {
+      background: var(--secondary);
+      padding: 30px;
+      border-radius: 10px;
+      transition: all 0.3s ease;
+    }
+
+    .member:hover {
+      box-shadow: 0 8px 25px rgba(139, 126, 201, 0.15);
+      transform: translateY(-3px);
+    }
+
+    .member .pic img {
+      border-radius: 8px;
+      margin-right: 20px;
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+    }
+
+    /* Testimonials */
+    .pricing .box {
+      border: 2px solid var(--primary-light);
+      border-radius: 10px;
+      padding: 40px 30px;
+      transition: all 0.3s ease;
+      background: var(--white);
+    }
+
+    .pricing .box:hover {
+      border-color: var(--primary);
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(139, 126, 201, 0.2);
+    }
+
+    .pricing .box h3 {
+      color: var(--dark);
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .pricing .box h4 {
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    /* Footer */
+    #footer {
+      background: var(--dark);
+      color: #ccc;
+      padding: 40px 0 20px;
+    }
+
+    #footer .footer-top {
+      padding: 40px 0;
+    }
+
+    .footer-newsletter {
+      background: linear-gradient(135deg, var(--primary) 0%, #9b8fd9 100%);
+      padding: 30px 0;
+      color: white;
+    }
+
+    .footer-newsletter input[type="email"] {
+      border: none;
+      padding: 12px 20px;
+      border-radius: 25px 0 0 25px;
+      width: 70%;
+    }
+
+    .footer-newsletter input[type="submit"] {
+      background: var(--white);
+      color: var(--primary);
+      border: none;
+      padding: 12px 30px;
+      border-radius: 0 25px 25px 0;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* FAQ Section */
+    .faq {
+      background: var(--secondary);
+      padding: 60px 0;
+    }
+
+    .faq-list a {
+      color: var(--dark);
+      font-weight: 600;
+    }
+  </style>
+</head>
 
 <body>
   <!-- ======= Header ======= -->
-  <header id="header" class="fixed-top ">
+  <header id="header" class="fixed-top">
     <div class="container d-flex align-items-center">
 
-      <h1 class="logo me-auto"><a href="index.html">Bharatiya Rescue</a></h1>
+      <h1 class="logo me-auto"><a href="index.html">Lost&Found</a></h1>
       <!-- Uncomment below if you prefer to use an image logo -->
       <!-- <a href="index.html" class="logo me-auto"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>-->
 
@@ -51,123 +288,109 @@
         <ul>
           <li><a class="nav-link scrollto active" href="#hero">Home</a></li>
           <li><a class="nav-link scrollto" href="#about">About</a></li>
-          <li><a class="nav-link scrollto" href="#skills">Technologies</a></li>
-          <li><a class="nav-link scrollto" href="#team">Team</a></li>
-          <li><a class="nav-link scrollto" href="#testimonials">Testimonials</a></li>
-          <li class="dropdown"><a href="#"><span>More</span> <i class="bi bi-chevron-down"></i></a>
-            <ul>
-              <li><a href="/missing">Missing Persons</a></li>
-              <li><a href="/locations">Tracked Locations</a></li>
-            </ul>
-          </li>
-          <li><a class="nav-link   scrollto" href="/register">Report Case</a></li>
-          <li><a class="getstarted scrollto" href="/surveillance">Surveillance Mode</a></li>
+          <li><a class="nav-link scrollto" href="#skills">Features</a></li>
+            <li><a class="nav-link scrollto" href="/missing">Missing Persons</a></li>
+          <li><a class="getstarted scrollto" href="/surveillance">Start Detection</a></li>
         </ul>
         <i class="bi bi-list mobile-nav-toggle"></i>
-      </nav><!-- .navbar -->
+      </nav>
     </div>
-  </header><!-- End Header -->
+  </header>
 
   <!-- ======= Hero Section ======= -->
   <section id="hero" class="d-flex align-items-center">
-
     <div class="container">
       <div class="row">
         <div class="col-lg-6 d-flex flex-column justify-content-center pt-4 pt-lg-0 order-2 order-lg-1" data-aos="fade-up" data-aos-delay="200">
-          <h1>Connecting Hearts, Reuniting Families</h1>
-          <h2>Bharatiya Rescue, powered by AI and ML, is a dedicated initiative committed to finding and reuniting missing individuals with their families across India. We leverage cutting-edge technology and compassionate teamwork to ensure that no one is left behind.</h2>
+          <h1>Find The Missing, Restore Hope</h1>
+          <h2>Lost&Found leverages advanced AI and facial recognition technology to help reunite missing individuals with their families. Together, we turn hope into reunion.</h2>
           <div class="d-flex justify-content-center justify-content-lg-start">
-            <a href="#about" class="btn-get-started scrollto">Get Started</a>
-            <a href="https://www.youtube.com/watch?v=jDDaplaOz7Q" class="glightbox btn-watch-video"><i class="bi bi-play-circle"></i><span>Watch Video</span></a>
+            <a href="/register" class="btn-get-started scrollto">Report Missing Person</a>
+            <a href="/surveillance" class="btn-get-started scrollto">Start Detection</a>
           </div>
         </div>
         <div class="col-lg-6 order-1 order-lg-2 hero-img" data-aos="zoom-in" data-aos-delay="200">
-          <img src="/media/img/hero-img.png" class="img-fluid animated" alt="">
+          <!-- Use a local hero image if available; falls back to a styled illustration box -->
+          <div style="height:400px; display:flex; align-items:center; justify-content:center;">
+            <img src="/static/img/hero-img.png" alt="Lost&amp;Found" style="max-width:100%; height:100%; object-fit:cover; border-radius:20px; box-shadow: 0 12px 30px rgba(45,37,64,0.12);" onerror="this.style.display='none'">
+            <div class="hero-fallback" style="display:none; background: linear-gradient(135deg, var(--primary-light) 0%, var(--secondary) 100%); border-radius:20px; padding:40px; text-align:center; height:100%; width:100%; align-items:center; justify-content:center;">
+              <i class="bi bi-search" style="font-size:80px; color:var(--primary);"></i>
+            </div>
+          </div>
         </div>
       </div>
     </div>
-
-  </section><!-- End Hero -->
+  </section>
 
   <main id="main">
-
-
 
     <!-- ======= About Us Section ======= -->
     <section id="about" class="about">
       <div class="container" data-aos="fade-up">
-
         <div class="section-title">
-          <h2>About Us</h2>
+          <h2>About Lost&Found</h2>
         </div>
 
         <div class="row content">
           <div class="col-lg-6">
-            <p>
-              At Bharatiya Rescue, we are a team of passionate engineers determined to tackle real-world challenges. Our mission is to harness the power of AI and ML to solve one of India's most pressing issues – reuniting missing individuals with their families.
-            </p>
+            <p><strong>Lost&Found</strong> is a humanitarian technology platform dedicated to reuniting missing individuals with their families using state-of-the-art AI and facial recognition technology.</p>
             <ul>
-              <li><i class="ri-check-double-line"></i> We believe in technology that serves humanity.</li>
-              <li><i class="ri-check-double-line"></i> Our team of skilled engineers is at the forefront of AI and ML innovation. </li>
-              <li><i class="ri-check-double-line"></i> While we are engineers, we are also driven by empathy and compassion. </li>
+              <li><i class="ri-check-double-line"></i> Real-time facial recognition from webcam feeds</li>
+              <li><i class="ri-check-double-line"></i> Instant email notifications when matches are found</li>
+              <li><i class="ri-check-double-line"></i> Easy-to-use reporting system for families</li>
             </ul>
           </div>
           <div class="col-lg-6 pt-4 pt-lg-0">
-            <p>
-              The Bharatiya Rescue App is just the beginning. We are constantly refining and expanding our technology to better serve our mission. Our team is excited about the future possibilities and the positive change we can bring to society.
-            </p>
+            <p>Our mission is to leverage cutting-edge technology to support law enforcement and families in their search efforts.</p>
             <ul>
-              <li><i class="ri-check-double-line"></i> Beyond lines of code and algorithms, we measure our success by the real-world impact we create. </li>
-              <li><i class="ri-check-double-line"></i> We are more than just engineers; we are a team united by a common purpose.</li>
-              <li><i class="ri-check-double-line"></i>Our engineers understand that solving real-world problems requires community engagement. </li>
+              <li><i class="ri-check-double-line"></i> Secure database of missing persons</li>
+              <li><i class="ri-check-double-line"></i> Privacy-focused approach to data handling</li>
+              <li><i class="ri-check-double-line"></i> Commitment to reuniting families</li>
             </ul>
           </div>
         </div>
 
       </div>
-    </section><!-- End About Us Section -->
+    </section>
 
-
-
-    <!-- ======= Technologies Section ======= -->
+    <!-- ======= Features Section ======= -->
     <section id="skills" class="services section-bg">
       <div class="container" data-aos="fade-up">
-
         <div class="section-title">
-          <h2>Technologies</h2>
-          <p>At Bharatiya Rescue, we are at the forefront of technological innovation, utilizing the latest advancements to create a cutting-edge missing person detection system. Our approach is grounded in the application of state-of-the-art technologies, including Artificial Intelligence (AI) and Machine Learning (ML).</p>
+          <h2>Core Features</h2>
+          <p>Lost&Found provides an integrated platform for reporting, tracking, and detecting missing individuals using advanced technology.</p>
         </div>
 
         <div class="row">
           <div class="col-xl-3 col-md-6 d-flex align-items-stretch" data-aos="zoom-in" data-aos-delay="100">
             <div class="icon-box">
-              <div class="icon"><i class="bx bxl-dribbble"></i></div>
-              <h4><a href="">Bootstrap</a></h4>
-              <p>Bootstrap is a popular, responsive, and front-end web framework, simplifying website development through its extensive pre-designed components and CSS styling.</p>
+              <div class="icon"><i class="bi bi-camera-video"></i></div>
+              <h4><a href="">Live Detection</a></h4>
+              <p>Real-time webcam integration for instant facial recognition and matching against registered missing persons.</p>
             </div>
           </div>
 
           <div class="col-xl-3 col-md-6 d-flex align-items-stretch mt-4 mt-md-0" data-aos="zoom-in" data-aos-delay="200">
             <div class="icon-box">
-              <div class="icon"><i class="bx bx-file"></i></div>
-              <h4><a href="">Django</a></h4>
-              <p>Django is a powerful and versatile web framework known for its ease of use, scalability, and robust features, making it a top choice for web developers worldwide.</p>
+              <div class="icon"><i class="bi bi-file-earmark-text"></i></div>
+              <h4><a href="">Report Management</a></h4>
+              <p>Simple case registration system for families to report missing individuals with photos and details.</p>
             </div>
           </div>
 
           <div class="col-xl-3 col-md-6 d-flex align-items-stretch mt-4 mt-xl-0" data-aos="zoom-in" data-aos-delay="300">
             <div class="icon-box">
-              <div class="icon"><i class="bx bx-tachometer"></i></div>
-              <h4><a href="">face-recgonition</a></h4>
-              <p>Face recognition, a cutting-edge technology, enables the identification of individuals through facial features, revolutionizing security and authentication methods.</p>
+              <div class="icon"><i class="bi bi-bell"></i></div>
+              <h4><a href="">Instant Alerts</a></h4>
+              <p>Email notifications sent immediately when a match is detected, keeping families informed in real-time.</p>
             </div>
           </div>
 
           <div class="col-xl-3 col-md-6 d-flex align-items-stretch mt-4 mt-xl-0" data-aos="zoom-in" data-aos-delay="400">
             <div class="icon-box">
-              <div class="icon"><i class="bx bx-layer"></i></div>
-              <h4><a href="">Sqlite3</a></h4>
-              <p>SQLite3 is a lightweight, self-contained, serverless database management system that excels in simplicity and efficiency, catering to various application needs.</p>
+              <div class="icon"><i class="bi bi-shield-check"></i></div>
+              <h4><a href="">Secure Database</a></h4>
+              <p>Encrypted and secure storage of personal information with strict privacy and data protection protocols.</p>
             </div>
           </div>
 
@@ -175,227 +398,71 @@
 
       </div>
     </section>
-    <!-- End Services Section -->
 
-    <!-- ======= Team Section ======= -->
-    <section id="team" class="team section-bg">
+    <!-- ======= About Project Section (replaces Team) ======= -->
+    <section id="about-project" class="about-project">
       <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Team</h2>
-          <p>At Bharatiya Rescue, our strength lies in the dedicated individuals who form our core team. Comprising experienced professionals and passionate advocates, our team is committed to leveraging technology for a noble cause.</p>
+        <div class="project-card" style="background: var(--white); padding: 36px; border-radius: 12px; box-shadow: 0 6px 20px rgba(45,37,64,0.06);">
+          <h2 style="color: var(--dark); margin-bottom: 12px;">About the Project</h2>
+          <p style="color: var(--text); font-size: 16px; line-height: 1.6;">Lost&Found is a humane technology platform built to help reunite missing individuals with their families. It combines a simple case reporting system with secure storage of case data and a real-time detection interface that uses facial recognition to match live camera frames against registered cases.</p>
+          <div style="margin-top:18px; display:flex; gap:16px; flex-wrap:wrap;">
+            <div style="flex:1; min-width:220px;">
+              <h4 style="margin-bottom:6px; color:var(--dark);">What it does</h4>
+              <ul style="color:var(--text);">
+                <li>Register missing person cases with photos and details</li>
+                <li>Browse and manage active cases</li>
+                <li>Run live detection from your webcam and receive instant alerts</li>
+              </ul>
+            </div>
+            <div style="flex:1; min-width:220px;">
+              <h4 style="margin-bottom:6px; color:var(--dark);">Privacy & Safety</h4>
+              <p style="color:var(--text);">Data is stored securely and used only for reunification efforts. Email alerts are sent to registered contacts when matches are found.</p>
+            </div>
+          </div>
         </div>
-
-        <div class="row">
-
-          <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="100">
-            <div class="member d-flex align-items-start">
-              <div class="pic"><img src="/media/img/team/team-2.JPG" class="img-fluid" alt=""></div>
-              <div class="member-info">
-                <h4>Priyanshu Panda</h4>
-                <span>Lead Developer</span>
-                <p>Priyanshu our coding virtuoso.Excellent problem-solving skills and experience in software development.</p>
-                <div class="social">
-                  <a href=""><i class="ri-twitter-fill"></i></a>
-                  <a href=""><i class="ri-facebook-fill"></i></a>
-                  <a href=""><i class="ri-instagram-fill"></i></a>
-                  <a href=""> <i class="ri-linkedin-box-fill"></i> </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-6 mt-4 mt-lg-0" data-aos="zoom-in" data-aos-delay="200">
-            <div class="member d-flex align-items-start">
-              <div class="pic"><img src="/media/img/team/team-4.jpg" class="img-fluid" alt=""></div>
-              <div class="member-info">
-                <h4>Akash Mohanty</h4>
-                <span>AI Specialist</span>
-                <p> Akash is our AI guru, specializing in deep learning. With years of experience in AI research and development.</p>
-                <div class="social">
-                  <a href=""><i class="ri-twitter-fill"></i></a>
-                  <a href=""><i class="ri-facebook-fill"></i></a>
-                  <a href=""><i class="ri-instagram-fill"></i></a>
-                  <a href=""> <i class="ri-linkedin-box-fill"></i> </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-6 mt-4" data-aos="zoom-in" data-aos-delay="300">
-            <div class="member d-flex align-items-start">
-              <div class="pic"><img src="/media/img/team/team-3.jpg" class="img-fluid" alt=""></div>
-              <div class="member-info">
-                <h4>Sarin Sahu</h4>
-                <span>UI/UX Designer</span>
-                <p>Sarin is the creative visionary who ensures our app is not only functional but also aesthetically pleasing</p>
-                <div class="social">
-                  <a href=""><i class="ri-twitter-fill"></i></a>
-                  <a href=""><i class="ri-facebook-fill"></i></a>
-                  <a href=""><i class="ri-instagram-fill"></i></a>
-                  <a href=""> <i class="ri-linkedin-box-fill"></i> </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- <div class="col-lg-6 mt-4" data-aos="zoom-in" data-aos-delay="400">
-            <div class="member d-flex align-items-start">
-              <div class="pic"><img src="/media/img/team/team-4.jpg" class="img-fluid" alt=""></div>
-              <div class="member-info">
-                <h4>Amanda Jepson</h4>
-                <span>Accountant</span>
-                <p>Dolorum tempora officiis odit laborum officiis et et accusamus</p>
-                <div class="social">
-                  <a href=""><i class="ri-twitter-fill"></i></a>
-                  <a href=""><i class="ri-facebook-fill"></i></a>
-                  <a href=""><i class="ri-instagram-fill"></i></a>
-                  <a href=""> <i class="ri-linkedin-box-fill"></i> </a>
-                </div>
-              </div>
-            </div>
-          </div> -->
-
-        </div>
-
       </div>
-    </section><!-- End Team Section -->
+    </section>
 
     <!-- ======= Testimonials Section ======= -->
-    <section id="testimonials" class="pricing">
-      <div class="container" data-aos="fade-up">
+      <!-- Testimonials/Reviews section removed -->
 
-        <div class="section-title">
-          <h2>Testimonals</h2>
-          <p>In the heart of our mission to reunite missing individuals with their families lie the stories of resilience, hope, and reunion. These testimonials are not just words; they are the voices of those whose lives have been touched by the Bharatiya Rescue initiative.</p>
-        </div>
-
+    <!-- ======= Quick Actions Section ======= -->
+    <section style="background: var(--secondary); padding: 60px 0;">
+      <div class="container text-center" data-aos="fade-up">
+        <h2 style="color: var(--dark); font-size: 36px; margin-bottom: 40px; font-weight: 700;">Take Action Today</h2>
         <div class="row">
-
-          <!-- <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
-            <div class="box">
-              <h3>Free Plan</h3>
-              <h4><sup>$</sup>0<span>per month</span></h4>
-              <ul>
-                <li><i class="bx bx-check"></i> Quam adipiscing vitae proin</li>
-                <li><i class="bx bx-check"></i> Nec feugiat nisl pretium</li>
-                <li><i class="bx bx-check"></i> Nulla at volutpat diam uteera</li>
-                <li class="na"><i class="bx bx-x"></i> <span>Pharetra massa massa ultricies</span></li>
-                <li class="na"><i class="bx bx-x"></i> <span>Massa ultricies mi quis hendrerit</span></li>
-              </ul>
-              <a href="#" class="buy-btn">Get Started</a>
-            </div>
-          </div> -->
-          
-          <div class="col-lg-4 mt-4 mt-lg-0" data-aos="fade-up" data-aos-delay="200">
-            <div class="box featured">
-              <h3>Reunited After Years of Searching</h3>
-              <h4>Mr Rajib Singh</h4>
-              <p>Bharatiya Rescue is a true miracle worker! My family and I had been searching for our missing relative for years. Thanks to their advanced technology and dedication, we were finally reunited with our loved one. We can't express our gratitude enough.</p>
-            </div>
+          <div class="col-lg-4 col-md-6 mb-4">
+            <a href="/register" style="text-decoration: none;">
+              <div style="background: var(--white); padding: 40px; border-radius: 10px; transition: all 0.3s; border-left: 4px solid var(--primary);">
+                <i class="bi bi-plus-circle" style="font-size: 48px; color: var(--primary);"></i>
+                <h4 style="margin-top: 20px; color: var(--dark);">Report Missing</h4>
+                <p style="color: var(--text);">Register a missing person case in minutes</p>
+              </div>
+            </a>
           </div>
-
-          <div class="col-lg-4 mt-4 mt-lg-0" data-aos="fade-up" data-aos-delay="200">
-            <div class="box featured">
-              <h3>A Beacon of Hope</h3>
-              <h4>Mr Yash Mohapatra</h4>
-              <p>"The speed and accuracy with which Bharatiya Rescue identified my missing friend were astonishing. Their use of AI technology is truly remarkable and has given hope to countless families like mine."</p>
-            </div>
+          <div class="col-lg-4 col-md-6 mb-4">
+            <a href="/missing" style="text-decoration: none;">
+              <div style="background: var(--white); padding: 40px; border-radius: 10px; transition: all 0.3s; border-left: 4px solid var(--primary);">
+                <i class="bi bi-eye" style="font-size: 48px; color: var(--primary);"></i>
+                <h4 style="margin-top: 20px; color: var(--dark);">View Cases</h4>
+                <p style="color: var(--text);">Browse active missing person cases</p>
+              </div>
+            </a>
           </div>
-
-          <div class="col-lg-4 mt-4 mt-lg-0" data-aos="fade-up" data-aos-delay="200">
-            <div class="box featured">
-              <h3>Finding Hope Amidst Despair</h3>
-              <h4>Mrs.Smruti Gupta</h4>
-              <p>When my sister went missing, we felt hopeless. Bharatiya Rescue not only provided us with a platform to report the disappearance but also used their advanced technology to locate them. Our family is whole again, thanks to their unwavering support.</p>
-            </div>
+          <div class="col-lg-4 col-md-6 mb-4">
+            <a href="/surveillance" style="text-decoration: none;">
+              <div style="background: var(--white); padding: 40px; border-radius: 10px; transition: all 0.3s; border-left: 4px solid var(--primary);">
+                <i class="bi bi-camera-video" style="font-size: 48px; color: var(--primary);"></i>
+                <h4 style="margin-top: 20px; color: var(--dark);">Start Detection</h4>
+                <p style="color: var(--text);">Activate real-time facial recognition</p>
+              </div>
+            </a>
           </div>
-
-          <!-- <div class="col-lg-4 mt-4 mt-lg-0" data-aos="fade-up" data-aos-delay="300">
-            <div class="box">
-              <h3>Developer Plan</h3>
-              <h4><sup>$</sup>49<span>per month</span></h4>
-              <ul>
-                <li><i class="bx bx-check"></i> Quam adipiscing vitae proin</li>
-                <li><i class="bx bx-check"></i> Nec feugiat nisl pretium</li>
-                <li><i class="bx bx-check"></i> Nulla at volutpat diam uteera</li>
-                <li><i class="bx bx-check"></i> Pharetra massa massa ultricies</li>
-                <li><i class="bx bx-check"></i> Massa ultricies mi quis hendrerit</li>
-              </ul>
-              <a href="#" class="buy-btn">Get Started</a>
-            </div>
-          </div> -->
-
         </div>
-
       </div>
-    </section><!-- End Pricing Section -->
+    </section>
 
-    <!-- ======= Frequently Asked Questions Section ======= -->
-    <section id="faq" class="faq section-bg">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Frequently Asked Questions</h2>
-          <p>These are some of the commonly asked questions by our users, along with detailed answers to provide you with the information you need to understand and engage with the Bharatiya Rescue initiative.</p>
-        </div>
-
-        <div class="faq-list">
-          <ul>
-            <li data-aos="fade-up" data-aos-delay="100">
-              <i class="bx bx-help-circle icon-help"></i> <a data-bs-toggle="collapse" class="collapse" data-bs-target="#faq-list-1">What is Bharatiya Rescue? <i class="bx bx-chevron-down icon-show"></i><i class="bx bx-chevron-up icon-close"></i></a>
-              <div id="faq-list-1" class="collapse show" data-bs-parent=".faq-list">
-                <p>
-                  Bharatiya Rescue is a pioneering initiative that leverages the power of Artificial Intelligence (AI) and Machine Learning (ML) to address the critical issue of missing individuals in India. Our mission is to reunite missing persons with their families by harnessing cutting-edge technology and a compassionate team of experts.
-                </p>
-              </div>
-            </li>
-
-            <li data-aos="fade-up" data-aos-delay="200">
-              <i class="bx bx-help-circle icon-help"></i> <a data-bs-toggle="collapse" data-bs-target="#faq-list-2" class="collapsed"> How does Bharatiya Rescue work? <i class="bx bx-chevron-down icon-show"></i><i class="bx bx-chevron-up icon-close"></i></a>
-              <div id="faq-list-2" class="collapse" data-bs-parent=".faq-list">
-                <p>
-                  Our system uses AI and ML algorithms to analyze data, including images and videos, to aid in the identification and location of missing individuals. By processing and cross-referencing information from various sources, we provide valuable insights to law enforcement agencies and families involved in the search
-                </p>
-              </div>
-            </li>
-
-            <li data-aos="fade-up" data-aos-delay="300">
-              <i class="bx bx-help-circle icon-help"></i> <a data-bs-toggle="collapse" data-bs-target="#faq-list-3" class="collapsed">How does Bharatiya Rescue prioritize privacy and data security?<i class="bx bx-chevron-down icon-show"></i><i class="bx bx-chevron-up icon-close"></i></a>
-              <div id="faq-list-3" class="collapse" data-bs-parent=".faq-list">
-                <p>
-                  We take data privacy and security seriously. We employ advanced encryption techniques to protect sensitive information and ensure that user data remains secure. We adhere to stringent data protection standards and regulations.
-                </p>
-              </div>
-            </li>
-
-            <li data-aos="fade-up" data-aos-delay="400">
-              <i class="bx bx-help-circle icon-help"></i> <a data-bs-toggle="collapse" data-bs-target="#faq-list-4" class="collapsed"> Are there any success stories or notable achievements of Bharatiya Rescue? <i class="bx bx-chevron-down icon-show"></i><i class="bx bx-chevron-up icon-close"></i></a>
-              <div id="faq-list-4" class="collapse" data-bs-parent=".faq-list">
-                <p>
-                  Yes, we have successfully assisted in locating and reuniting missing individuals with their families. We have received recognition and praise for our efforts, and you can find testimonials and success stories on our website.
-                </p>
-              </div>
-            </li>
-
-            <li data-aos="fade-up" data-aos-delay="500">
-              <i class="bx bx-help-circle icon-help"></i> <a data-bs-toggle="collapse" data-bs-target="#faq-list-5" class="collapsed">What are the future plans and goals of Bharatiya Rescue? <i class="bx bx-chevron-down icon-show"></i><i class="bx bx-chevron-up icon-close"></i></a>
-              <div id="faq-list-5" class="collapse" data-bs-parent=".faq-list">
-                <p>
-                  Our future plans involve expanding our technological capabilities, reaching more communities, and collaborating with law enforcement agencies to make our system even more effective in reuniting missing individuals with their families.
-                </p>
-              </div>
-            </li>
-
-          </ul>
-        </div>
-
-      </div>
-    </section><!-- End Frequently Asked Questions Section -->
-
-
-
-  </main><!-- End #main -->
+  </main>
 
   <!-- ======= Footer ======= -->
   <footer id="footer">
@@ -404,10 +471,10 @@
       <div class="container">
         <div class="row justify-content-center">
           <div class="col-lg-6">
-            <h4>Join Our Newsletter</h4>
-            <p>Join the Bharatiya Rescue Newsletter community to stay updated on our mission to reunite missing individuals with their families. By subscribing, you'll receive the latest news, updates, success stories, and insights into how technology is making a difference in our society.</p>
+            <h4>Stay Updated</h4>
+            <p>Subscribe to receive updates on successful reunifications and important news from the Lost&Found platform.</p>
             <form action="" method="post">
-              <input type="email" name="email"><input type="submit" value="Subscribe">
+              <input type="email" name="email" placeholder="Your email"><input type="submit" value="Subscribe">
             </form>
           </div>
         </div>
@@ -419,46 +486,42 @@
         <div class="row">
 
           <div class="col-lg-3 col-md-6 footer-contact">
-            <h3>Bharatiya Rescue</h3>
+            <h3>Lost&Found</h3>
             <p>
-              GIET University <br>
-              Gunupur,Rayagada,Odisha,765022<br>
-              India <br><br>
-              <strong>Phone:</strong> +91 99895 54885<br>
-              <strong>Email:</strong> info@bharatiyarescue.com<br>
+              Reuniting Families Through Technology<br>
+              India<br><br>
+              <strong>Email:</strong> info@lostandfound.org<br>
             </p>
           </div>
 
           <div class="col-lg-3 col-md-6 footer-links">
-            <h4>Useful Links</h4>
+            <h4>Quick Links</h4>
             <ul>
-              <li><i class="bx bx-chevron-right"></i> <a href="#">Home</a></li>
-              <li><i class="bx bx-chevron-right"></i> <a href="#">About us</a></li>
-              <li><i class="bx bx-chevron-right"></i> <a href="#">Services</a></li>
-              <li><i class="bx bx-chevron-right"></i> <a href="#">Terms of service</a></li>
-              <li><i class="bx bx-chevron-right"></i> <a href="#">Privacy policy</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="/">Home</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#about">About</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="/missing">Missing Persons</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="/register">Report Case</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="/surveillance">Detection</a></li>
             </ul>
           </div>
 
-          <!-- <div class="col-lg-3 col-md-6 footer-links">
-            <h4>Our Services</h4>
+          <div class="col-lg-3 col-md-6 footer-links">
+            <h4>Features</h4>
             <ul>
-              <li><i class="bx bx-chevron-right"></i> <a href="#">Web Design</a></li>
-              <li><i class="bx bx-chevron-right"></i> <a href="#">Web Development</a></li>
-              <li><i class="bx bx-chevron-right"></i> <a href="#">Product Management</a></li>
-              <li><i class="bx bx-chevron-right"></i> <a href="#">Marketing</a></li>
-              <li><i class="bx bx-chevron-right"></i> <a href="#">Graphic Design</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="">Live Detection</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="">Case Management</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="">Instant Alerts</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="">Secure Database</a></li>
             </ul>
-          </div> -->
+          </div>
 
           <div class="col-lg-3 col-md-6 footer-links">
-            <h4>Our Social Networks</h4>
-            <p>Stay updated, engaged,and connected with Bharatiya Rescue through our social media channels. Join our online community to follow our mission, discover inspiring stories, and get involved in our cause.</p>
+            <h4>Connect With Us</h4>
+            <p>Follow our mission to reunite families through technology and innovation.</p>
             <div class="social-links mt-3">
               <a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>
               <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
               <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a>
-              <a href="#" class="google-plus"><i class="bx bxl-skype"></i></a>
               <a href="#" class="linkedin"><i class="bx bxl-linkedin"></i></a>
             </div>
           </div>
@@ -469,19 +532,10 @@
 
     <div class="container footer-bottom clearfix">
       <div class="copyright">
-        &copy; Copyright <strong><span>Bharatiya Rescue</span></strong>. All Rights Reserved
+        &copy; Copyright <strong><span>Lost&Found</span></strong> 2025. All Rights Reserved
       </div>
-
-      <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you purchased the pro version. -->
-        <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/-free-bootstrap-html-template-corporate/ -->
-        <!-- Designed by <a href="https://bootstrapmade.com/"></a> -->
-      </div>
-
     </div>
-  </footer><!-- End Footer -->
+  </footer>
 
   <div id="preloader"></div>
   <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>

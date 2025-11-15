@@ -17,7 +17,7 @@ class MissingPerson(models.Model):
     address = models.TextField()
     email = models.EmailField()
     phone_number = models.CharField(max_length=10)  # Assuming a maximum of 15 digits for phone number
-    aadhar_number = models.CharField(max_length=12, unique=True)  # Aadhar number is 12 digits and should be unique
+    aadhar_number = models.CharField(max_length=12, unique=True)  # ID number (e.g. government-issued) — store as string and ensure uniqueness
     image = models.ImageField(upload_to='missing_persons/')  # Store images in a 'missing_persons' directory
     missing_from = models.DateField()
     gender = models.CharField(max_length=10, choices=GENDER_CHOICES)
